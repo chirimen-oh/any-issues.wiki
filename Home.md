@@ -1,4 +1,4 @@
-# 今後(2016.07.04以降)は、[meeting リポジトリに記載](https://github.com/chirimen-oh/meeting)
+# 今後(2016.07.04以降)は、[meeting リポジトリ](https://github.com/chirimen-oh/meeting)に記載
 # Welcome to the CHRIMEN meeting wiki!
 
 ## ◆ 目的
